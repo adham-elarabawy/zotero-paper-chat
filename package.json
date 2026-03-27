@@ -1,0 +1,8 @@
+{
+  "name": "zotero-paper-chat",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "zip -r paper-chat.xpi manifest.json bootstrap.js content/ && echo 'Built paper-chat.xpi'",
+    "reload": "echo 'Paste in Tools → Developer → Run JavaScript:' && echo 'await Zotero.Plugins.reload(\"paper-chat@zotero-plugin\")'"
+  }
+}

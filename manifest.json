@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Paper Chat",
+  "version": "0.1.0",
+  "description": "Ask questions about papers using Claude or OpenAI",
+  "applications": {
+    "zotero": {
+      "id": "paper-chat@zotero-plugin",
+      "update_url": "https://raw.githubusercontent.com/adham/zotero-paper-chat/main/updates.json",
+      "strict_min_version": "7.9.9",
+      "strict_max_version": "9.9.9"
+    }
+  }
+}
